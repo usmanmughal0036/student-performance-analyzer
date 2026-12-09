@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Performance Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <h1>Student Performance Analyzer</h1>
+    <p>Estimate a student's Math score from Reading and Writing scores.</p>
+
+    <label>Reading score (0–100)
+      <input id="reading" type="number" min="0" max="100" step="1">
+    </label>
+
+    <label>Writing score (0–100)
+      <input id="writing" type="number" min="0" max="100" step="1">
+    </label>
+
+    <button id="predict">Predict Math Score</button>
+
+    <p id="result" role="status"></p>
+    <p id="error" role="alert"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

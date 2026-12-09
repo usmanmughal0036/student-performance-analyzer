@@ -1,0 +1,14 @@
+{
+  "model_type": "linear_regression",
+  "target": "math score",
+  "features": [
+    "reading score",
+    "writing score"
+  ],
+  "coefficients": [
+    0.5755599740328438,
+    0.27176145521140394
+  ],
+  "intercept": 7.85940588782988,
+  "version": 1
+}
